@@ -9,3 +9,4 @@ Things we need(incomplete list):
 •computer player actions  
 •there is a slight conflict between player.h and card.h that is preventing compiling  
 •interface and input validation for human players  
+•deck builder/shuffler
