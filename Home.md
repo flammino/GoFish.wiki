@@ -8,4 +8,4 @@ Things we need(incomplete list):
 •overall game logic  
 •computer player actions  
 •there is a slight conflict between player.h and card.h that is preventing compiling  
-•input validation for human players  
+•interface and input validation for human players  
